@@ -1,24 +1,6 @@
 # swatson555-blog-compiler
 
-**A static site generator for [swatson555.github.io](https://swatson555.github.io).**
-
-## Description
-This project is a static site generator built with **Haskell** and **Hakyll**. It handles the compilation of Markdown source files into a static HTML website, enforcing strict separation between content, logic, and presentation.
-
-## Table of Contents
-* [Architecture](#architecture)
-* [Usage](#usage)
-* [Project Structure](#project-structure)
-
-## Architecture
-The build graph transforms source content into deployable artifacts through a unidirectional pipeline.
-
-```mermaid
-flowchart LR
-    A([Source: Markdown]) --> B(Pandoc Reader)
-    B -->|AST| C(Templating)
-    C --> D([Final Artifact])
-```
+This project is a static site generator built with Haskell and Hakyll. It handles the compilation of Markdown source files into a static HTML website, enforcing strict separation between content, logic, and presentation.
 
 ## Usage
 
